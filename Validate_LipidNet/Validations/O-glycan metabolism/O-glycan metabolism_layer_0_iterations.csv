@@ -1,0 +1,42 @@
+Iteration,Fully predicted,Partially predicted,Non rpedicted,Not in Recon3D,Recon3D,Total Putative Reactions,Layer0,Sensitivity,Precision
+200,2,3,1,1,6,8,"[('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1), ('C_M_sT_antigen_g', 1)]",0.833333333,0.875
+201,2,3,1,1,6,8,"[('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_core4_g', 1), ('C_M_cmpacna_g', 1), ('C_M_sT_antigen_g', 1)]",0.833333333,0.875
+202,2,3,1,1,6,8,"[('C_M_core2_g', 1), ('C_M_cmpacna_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_sT_antigen_g', 1)]",0.833333333,0.875
+203,2,3,1,1,6,8,"[('C_M_core2_g', 1), ('C_M_sT_antigen_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.875
+204,1,4,1,1,6,7,"[('C_M_core2_g', 1), ('C_M_cmp_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.857142857
+205,3,3,0,1,6,9,"[('C_M_core2_g', 1), ('C_M_ser__L_c', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",1,0.888888889
+206,3,3,0,1,6,9,"[('C_M_core2_g', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",1,0.888888889
+207,2,3,1,1,6,8,"[('C_M_core2_g', 1), ('C_M_h2o_c', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.875
+208,2,3,1,1,6,8,"[('C_M_core4_g', 1), ('C_M_udpgal_g', 1), ('C_M_core2_g', 1), ('C_M_cmpacna_g', 1), ('C_M_sT_antigen_g', 1)]",0.833333333,0.875
+209,2,3,1,1,6,8,"[('C_M_core4_g', 1), ('C_M_cmpacna_g', 1), ('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_sT_antigen_g', 1)]",0.833333333,0.875
+210,2,3,1,1,6,8,"[('C_M_core4_g', 1), ('C_M_sT_antigen_g', 1), ('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.875
+211,1,4,1,1,6,7,"[('C_M_core4_g', 1), ('C_M_cmp_g', 1), ('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.857142857
+212,3,3,0,1,6,9,"[('C_M_core4_g', 1), ('C_M_ser__L_c', 1), ('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",1,0.888888889
+213,3,3,0,1,6,9,"[('C_M_core4_g', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",1,0.888888889
+214,2,3,1,1,6,8,"[('C_M_core4_g', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.875
+215,2,3,1,1,6,8,"[('C_M_udpgal_g', 1), ('C_M_cmpacna_g', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_sT_antigen_g', 1)]",0.833333333,0.875
+216,2,3,1,1,6,8,"[('C_M_udpgal_g', 1), ('C_M_sT_antigen_g', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.875
+217,1,4,1,1,6,7,"[('C_M_udpgal_g', 1), ('C_M_cmp_g', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.857142857
+218,3,3,0,1,6,9,"[('C_M_udpgal_g', 1), ('C_M_ser__L_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_cmpacna_g', 1)]",1,0.888888889
+219,3,3,0,1,6,9,"[('C_M_udpgal_g', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_cmpacna_g', 1)]",1,0.888888889
+220,2,3,1,1,6,8,"[('C_M_udpgal_g', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_cmpacna_g', 1)]",0.833333333,0.875
+221,2,3,1,1,6,8,"[('C_M_cmpacna_g', 1), ('C_M_sT_antigen_g', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.875
+222,1,4,1,1,6,7,"[('C_M_cmpacna_g', 1), ('C_M_cmp_g', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.857142857
+223,3,3,0,1,6,9,"[('C_M_cmpacna_g', 1), ('C_M_ser__L_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.888888889
+224,3,3,0,1,6,9,"[('C_M_cmpacna_g', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.888888889
+225,2,3,1,1,6,8,"[('C_M_cmpacna_g', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.875
+226,2,3,1,1,6,8,"[('C_M_sT_antigen_g', 1), ('C_M_cmp_g', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.875
+227,3,3,0,5,6,13,"[('C_M_sT_antigen_g', 1), ('C_M_ser__L_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.615384615
+228,3,3,0,5,6,13,"[('C_M_sT_antigen_g', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.615384615
+229,2,3,1,5,6,12,"[('C_M_sT_antigen_g', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.583333333
+230,3,3,0,1,6,9,"[('C_M_cmp_g', 1), ('C_M_ser__L_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.888888889
+231,3,3,0,1,6,9,"[('C_M_cmp_g', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.888888889
+232,2,3,1,1,6,8,"[('C_M_cmp_g', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.875
+233,2,3,1,5,6,12,"[('C_M_ser__L_c', 1), ('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",0.833333333,0.583333333
+234,3,3,0,5,6,13,"[('C_M_ser__L_c', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.615384615
+235,3,3,0,5,6,13,"[('C_M_Ser_Gly_Ala_X_Gly_c', 1), ('C_M_h2o_c', 1), ('C_M_core2_g', 1), ('C_M_core4_g', 1), ('C_M_udpgal_g', 1)]",1,0.615384615
+,,,,,,,,,
+,,,,,,,,0.898148148,0.83182404
+,,,,,,,,0.082402205,0.103624889
+,,,,,,,,0.833333333,0.583333333
+,,,,,,,,1,0.888888889

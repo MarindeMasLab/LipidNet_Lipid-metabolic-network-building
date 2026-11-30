@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="node" attr.name="style" attr.type="string"/>
+<key id="d2" for="node" attr.name="image" attr.type="string"/>
+<key id="d1" for="node" attr.name="type" attr.type="string"/>
+<key id="d0" for="node" attr.name="SMILES" attr.type="string"/>
+<graph edgedefault="undirected"><node id="origin"/>
+<node id="C_M_ppi_c">
+  <data key="d0">[O]=[P]([O-])([O-])[O][P](=[O])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ppi_c.png</data>
+</node>
+<node id="C_M_ttc_ggdp_c">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]\[CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ttc_ggdp_c.png</data>
+</node>
+<node id="C_M_dmpp_c">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dmpp_c.png</data>
+</node>
+<node id="C_M_frdp_c">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2][C]([CH3])=[CH][CH2][CH2][C]([CH3])=[CH][CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_frdp_c.png</data>
+</node>
+<node id="C_M_dedoldp__L_c">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]\[CH2][CH2]/[C]([CH3])=[CH]\[CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dedoldp__L_c.png</data>
+</node>
+<node id="C_M_h_c">
+  <data key="d0">[H+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h_c.png</data>
+</node>
+<node id="C_M_doldp__L_c">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]\[CH2][CH2][CH]([CH3])[CH2][CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_doldp__L_c.png</data>
+</node>
+<node id="C_M_h2o_c">
+  <data key="d0">[OH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h2o_c.png</data>
+</node>
+<node id="C_M_dolp__L_c">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]\[CH2][CH2][CH]([CH3])[CH2][CH2][O][P](=[O])([OH])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dolp__L_c.png</data>
+</node>
+<node id="C_M_pi_c">
+  <data key="d0">[O]=[P]([O-])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pi_c.png</data>
+</node>
+<node id="C_M_dolp__L_r">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]\[CH2][CH2][CH]([CH3])[CH2][CH2][O][P](=[O])([OH])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dolp__L_r.png</data>
+</node>
+<node id="C_M_udpg_r">
+  <data key="d0">[O]=[c]1[n][c]([O-])[cH][cH][n]1[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][C@H]2[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]2[OH])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_udpg_r.png</data>
+</node>
+<node id="C_M_dolglcp__L_r">
+  <data key="d0">[CH3][C]([CH3])=[CH][CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]/[CH2][CH2]/[C]([CH3])=[CH]\[CH2][CH2][CH]([CH3])[CH2][CH2][O][P](=[O])([OH])[O][C@@H]1[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dolglcp__L_r.png</data>
+</node>
+<node id="C_M_udp_r">
+  <data key="d0">[O]=[c]1[n][c]([O-])[cH][cH][n]1[C@@H]1[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_udp_r.png</data>
+</node>
+<node id="C_M_uacgam_g">
+  <data key="d0">[CH3][C]([O-])=[N][C@@H]1[C@H]([O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@@H]2[O][C@H]([n]3[cH][cH][c]([O-])[n][c]3=[O])[C@@H]([OH])[C@H]2[OH])[O][C@@H]([CH2][OH])[C@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_uacgam_g.png</data>
+</node>
+<node id="C_M_h_g">
+  <data key="d0">[H+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h_g.png</data>
+</node>
+<node id="C_M_udp_g">
+  <data key="d0">[O]=[c]1[n][c]([O-])[cH][cH][n]1[C@@H]1[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_udp_g.png</data>
+</node>
+<node id="R_HMR_1532">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_7255">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_7256">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_7278">
+  <data key="d3">reaction</data>
+</node>
+<edge source="C_M_ppi_c" target="R_HMR_1532"/>
+<edge source="C_M_ttc_ggdp_c" target="R_HMR_1532"/>
+<edge source="C_M_dmpp_c" target="R_HMR_1532"/>
+<edge source="C_M_frdp_c" target="R_HMR_1532"/>
+<edge source="C_M_dedoldp__L_c" target="R_HMR_7255"/>
+<edge source="C_M_h_c" target="R_HMR_7255"/>
+<edge source="C_M_h_c" target="R_HMR_7256"/>
+<edge source="C_M_doldp__L_c" target="R_HMR_7255"/>
+<edge source="C_M_doldp__L_c" target="R_HMR_7256"/>
+<edge source="C_M_h2o_c" target="R_HMR_7256"/>
+<edge source="C_M_dolp__L_c" target="R_HMR_7256"/>
+<edge source="C_M_pi_c" target="R_HMR_7256"/>
+<edge source="C_M_dolp__L_r" target="R_HMR_7278"/>
+<edge source="C_M_udpg_r" target="R_HMR_7278"/>
+<edge source="C_M_dolglcp__L_r" target="R_HMR_7278"/>
+<edge source="C_M_udp_r" target="R_HMR_7278"/>
+</graph></graphml>

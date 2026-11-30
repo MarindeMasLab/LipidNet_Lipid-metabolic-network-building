@@ -1,0 +1,2137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="node" attr.name="style" attr.type="string"/>
+<key id="d2" for="node" attr.name="image" attr.type="string"/>
+<key id="d1" for="node" attr.name="type" attr.type="string"/>
+<key id="d0" for="node" attr.name="SMILES" attr.type="string"/>
+<graph edgedefault="undirected"><node id="origin"/>
+<node id="C_M_ach_e">
+  <data key="d0">[CH3][C](=[O])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ach_e.png</data>
+</node>
+<node id="C_M_h2o_e">
+  <data key="d0">[OH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h2o_e.png</data>
+</node>
+<node id="C_M_ac_e">
+  <data key="d0">[CH3][C](=[O])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ac_e.png</data>
+</node>
+<node id="C_M_chol_e">
+  <data key="d0">[CH3][N+]([CH3])([CH3])[CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_chol_e.png</data>
+</node>
+<node id="C_M_h_e">
+  <data key="d0">[H+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h_e.png</data>
+</node>
+<node id="C_M_cdpdag_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O][CH2][C@H]1[O][C@@H]([n]2[cH][cH][c]([NH2])[n][c]2=[O])[C@H]([OH])[C@@H]1[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cdpdag_hs_c.png</data>
+</node>
+<node id="C_M_inost_c">
+  <data key="d0">[OH][C@H]1[C@H]([OH])[C@@H]([OH])[C@H]([OH])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_inost_c.png</data>
+</node>
+<node id="C_M_cmp_c">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[OH])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cmp_c.png</data>
+</node>
+<node id="C_M_h_c">
+  <data key="d0">[H+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h_c.png</data>
+</node>
+<node id="C_M_pail_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][C@@H]1[C@H]([OH])[C@H]([OH])[C@@H]([OH])[C@H]([OH])[C@H]1[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pail_hs_c.png</data>
+</node>
+<node id="C_M_ctp_c">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ctp_c.png</data>
+</node>
+<node id="C_M_pa_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O-])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pa_hs_c.png</data>
+</node>
+<node id="C_M_ppi_c">
+  <data key="d0">[O]=[P]([O-])([O-])[O][P](=[O])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ppi_c.png</data>
+</node>
+<node id="C_M_ctp_m">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ctp_m.png</data>
+</node>
+<node id="C_M_h_m">
+  <data key="d0">[H+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h_m.png</data>
+</node>
+<node id="C_M_pa_hs_m">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O-])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pa_hs_m.png</data>
+</node>
+<node id="C_M_cdpdag_hs_m">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O][CH2][C@H]1[O][C@@H]([n]2[cH][cH][c]([NH2])[n][c]2=[O])[C@H]([OH])[C@@H]1[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cdpdag_hs_m.png</data>
+</node>
+<node id="C_M_ppi_m">
+  <data key="d0">[O]=[P]([O-])([O-])[O][P](=[O])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ppi_m.png</data>
+</node>
+<node id="C_M_cdpchol_c">
+  <data key="d0">[CH3][N+]([CH3])([CH3])[CH2][CH2][O][P](=[O])([OH])[O][P](=[O])([O-])[O][CH2][C@H]1[O][C@@H]([n]2[cH][cH][c](=[NH])[n][c]2[O-])[C@H]([OH])[C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cdpchol_c.png</data>
+</node>
+<node id="C_M_dag_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dag_hs_c.png</data>
+</node>
+<node id="C_M_pchol_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pchol_hs_c.png</data>
+</node>
+<node id="C_M_cdpea_c">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][CH2][NH2])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cdpea_c.png</data>
+</node>
+<node id="C_M_pe_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([CH2][O][P](=[O])([OH])[O][CH2][CH2][NH3+])[O][C](=[O])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe_hs_c.png</data>
+</node>
+<node id="C_M_accoa_c">
+  <data key="d0">[CH3][C](=[O])[S][CH2][CH2][N]=[C]([O-])[CH2][CH2][N]=[C]([O-])[C@H]([OH])[C]([CH3])([CH3])[CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@H]1[O][C@@H]([n]2[cH][n][c]3[c]([NH2])[n][cH][n][c]32)[C@H]([OH])[C@@H]1[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_accoa_c.png</data>
+</node>
+<node id="C_M_chol_c">
+  <data key="d0">[CH3][N+]([CH3])([CH3])[CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_chol_c.png</data>
+</node>
+<node id="C_M_ach_c">
+  <data key="d0">[CH3][C](=[O])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ach_c.png</data>
+</node>
+<node id="C_M_coa_c">
+  <data key="d0">[CH3][C]([CH3])([CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@H]1[O][C@@H]([n]2[cH][n][c]3[c]([NH2])[n][cH][n][c]32)[C@H]([OH])[C@@H]1[O][P](=[O])([O-])[O-])[C@@H]([OH])[C]([O-])=[N][CH2][CH2][C]([O-])=[N][CH2][CH2][SH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_coa_c.png</data>
+</node>
+<node id="C_M_accoa_n">
+  <data key="d0">[CH3][C](=[O])[S][CH2][CH2][N]=[C]([O-])[CH2][CH2][N]=[C]([O-])[C@H]([OH])[C]([CH3])([CH3])[CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@H]1[O][C@@H]([n]2[cH][n][c]3[c]([NH2])[n][cH][n][c]32)[C@H]([OH])[C@@H]1[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_accoa_n.png</data>
+</node>
+<node id="C_M_chol_n">
+  <data key="d0">[CH3][N+]([CH3])([CH3])[CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_chol_n.png</data>
+</node>
+<node id="C_M_ach_n">
+  <data key="d0">[CH3][C](=[O])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ach_n.png</data>
+</node>
+<node id="C_M_coa_n">
+  <data key="d0">[CH3][C]([CH3])([CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@H]1[O][C@@H]([n]2[cH][n][c]3[c]([NH2])[n][cH][n][c]32)[C@H]([OH])[C@@H]1[O][P](=[O])([O-])[O-])[C@@H]([OH])[C]([O-])=[N][CH2][CH2][C]([O-])=[N][CH2][CH2][SH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_coa_n.png</data>
+</node>
+<node id="C_M_cholp_c">
+  <data key="d0">[CH3][N+]([CH3])([CH3])[CH2][CH2][O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cholp_c.png</data>
+</node>
+<node id="C_M_h2o_c">
+  <data key="d0">[OH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h2o_c.png</data>
+</node>
+<node id="C_M_pi_c">
+  <data key="d0">[O]=[P]([O-])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pi_c.png</data>
+</node>
+<node id="C_M_atp_c">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_atp_c.png</data>
+</node>
+<node id="C_M_adp_c">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_adp_c.png</data>
+</node>
+<node id="C_M_etha_c">
+  <data key="d0">[NH3+][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_etha_c.png</data>
+</node>
+<node id="C_M_ethamp_c">
+  <data key="d0">[NH2][CH2][CH2][O][P](=[O])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ethamp_c.png</data>
+</node>
+<node id="C_M_atp_m">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_atp_m.png</data>
+</node>
+<node id="C_M_glyc_m">
+  <data key="d0">[OH][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyc_m.png</data>
+</node>
+<node id="C_M_adp_m">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_adp_m.png</data>
+</node>
+<node id="C_M_glyc3p_m">
+  <data key="d0">[O]=[P]([O-])([O-])[O][CH2][C@H]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyc3p_m.png</data>
+</node>
+<node id="C_M_lpchol_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_lpchol_hs_c.png</data>
+</node>
+<node id="C_M_Rtotal_c">
+  <data key="d0">[*][C](=[O])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_Rtotal_c.png</data>
+</node>
+<node id="C_M_g3pc_c">
+  <data key="d0">[CH3][N+]([CH3])([CH3])[CH2][CH2][O][P](=[O])([O-])[O][CH2][C@H]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_g3pc_c.png</data>
+</node>
+<node id="C_M_paf_hs_c">
+  <data key="d0">[*][O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[O][C]([CH3])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_paf_hs_c.png</data>
+</node>
+<node id="C_M_ac_c">
+  <data key="d0">[CH3][C](=[O])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ac_c.png</data>
+</node>
+<node id="C_M_ak2lgchol_hs_c">
+  <data key="d0">[*][O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ak2lgchol_hs_c.png</data>
+</node>
+<node id="C_M_paf_hs_e">
+  <data key="d0">[*][O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[O][C]([CH3])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_paf_hs_e.png</data>
+</node>
+<node id="C_M_ak2lgchol_hs_e">
+  <data key="d0">[*][O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ak2lgchol_hs_e.png</data>
+</node>
+<node id="C_M_glyc3p_c">
+  <data key="d0">[O]=[P]([O-])([O-])[O][CH2][C@H]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyc3p_c.png</data>
+</node>
+<node id="C_M_pgp_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O][CH2][CH]([OH])[CH2][O][P](=[O])([O-])[O-])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pgp_hs_c.png</data>
+</node>
+<node id="C_M_pail4p_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][C@H]1[C@H]([OH])[C@@H]([OH])[C@H]([O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pail4p_hs_c.png</data>
+</node>
+<node id="C_M_pail45p_hs_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][O][P](=[O])([O-])[O][C@@H]1[C@H]([OH])[C@H]([OH])[C@@H]([O][P](=[O])([O-])[O-])[C@H]([O][P](=[O])([O-])[O-])[C@H]1[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pail45p_hs_c.png</data>
+</node>
+<node id="C_M_Rtotal2_c">
+  <data key="d0">[*][C](=[O])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_Rtotal2_c.png</data>
+</node>
+<node id="C_M_pchol_hs_e">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pchol_hs_e.png</data>
+</node>
+<node id="C_M_Rtotal2_e">
+  <data key="d0">[*][C](=[O])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_Rtotal2_e.png</data>
+</node>
+<node id="C_M_lpchol_hs_e">
+  <data key="d0">[*][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_lpchol_hs_e.png</data>
+</node>
+<node id="C_M_acald_c">
+  <data key="d0">[CH3][CH]=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_acald_c.png</data>
+</node>
+<node id="C_M_nh4_c">
+  <data key="d0">[NH4+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nh4_c.png</data>
+</node>
+<node id="C_M_glyald_c">
+  <data key="d0">[O]=[CH][C@H]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyald_c.png</data>
+</node>
+<node id="C_M_nadph_c">
+  <data key="d0">[NH]=[C]([O-])[C]1=[CH][N]([C@H]2[O][C@@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][CH2][C@@H]3[O][C@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@@H]([O][P](=[O])([O-])[O-])[C@H]3[OH])[C@H]([OH])[C@@H]2[OH])[CH]=[CH][CH2]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nadph_c.png</data>
+</node>
+<node id="C_M_glyc_c">
+  <data key="d0">[OH][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyc_c.png</data>
+</node>
+<node id="C_M_nadp_c">
+  <data key="d0">[NH]=[C]([O-])[c]1[cH][cH][cH][n+]([C@@H]2[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([O-])[O][CH2][C@H]3[O][C@@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@H]([O][P](=[O])([O-])[O-])[C@@H]3[OH])[C@@H]([OH])[C@H]2[OH])[cH]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nadp_c.png</data>
+</node>
+<node id="C_M_amet_c">
+  <data key="d0">[CH3][S+]([CH2][CH2][C@H]([NH2])[C](=[O])[OH])[CH2][C@H]1[O][C@@H]([n]2[cH][n][c]3[c]([NH2])[n][cH][n][c]32)[C@H]([OH])[C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_amet_c.png</data>
+</node>
+<node id="C_M_HC00718_c">
+  <data key="d0">[CH3][NH][CH2][CH2][O][P](=[O])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC00718_c.png</data>
+</node>
+<node id="C_M_ahcys_c">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][S][CH2][CH2][C@H]([NH2])[C](=[O])[OH])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ahcys_c.png</data>
+</node>
+<node id="C_M_sph1p_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C@@H]([OH])[C@@H]([NH2])[CH2][O][P](=[O])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sph1p_c.png</data>
+</node>
+<node id="C_M_hxdcal_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH]=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_hxdcal_c.png</data>
+</node>
+<node id="C_M_12dgr120_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([CH2][OH])[O][C](=[O])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_12dgr120_e.png</data>
+</node>
+<node id="C_M_cdpea_e">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][CH2][NH2])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cdpea_e.png</data>
+</node>
+<node id="C_M_cmp_e">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[OH])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cmp_e.png</data>
+</node>
+<node id="C_M_pe_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([CH2][O][P](=[O])([OH])[O][CH2][CH2][NH3+])[O][C](=[O])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe_hs_e.png</data>
+</node>
+<node id="C_M_ps_hs_c">
+  <data key="d0">[CH3][CH2][CH2][C](=[O])[O][C@H]([CH2][O][C](=[O])[CH2][CH3])[CH2][O][P](=[O])([OH])[O][CH2][C@H]([NH2])[C](=[O])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ps_hs_c.png</data>
+</node>
+<node id="C_M_ser__L_c">
+  <data key="d0">[NH2][C@@H]([CH2][OH])[C](=[O])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_ser__L_c.png</data>
+</node>
+<node id="C_M_crm_hs_c">
+  <data key="d0">[*][C](=[O])[NH][C@@H]([CH2][OH])[C@H]([OH])/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_crm_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18114_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18114_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18121_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18121_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln181221_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln181221_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18122_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18122_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18123_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18123_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln180241_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln180241_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln1824_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln1824_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln1825_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln1825_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18115_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18115_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln181161_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln181161_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18116_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18116_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18117_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18117_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18118_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18118_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln181181_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln181181_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln181201_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[CH]([OH])/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln181201_hs_c.png</data>
+</node>
+<node id="C_M_sphmyln18120_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH]([OH])[CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[N]=[C]([OH])[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln18120_hs_c.png</data>
+</node>
+<node id="C_M_dag_hs_e">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dag_hs_e.png</data>
+</node>
+<node id="C_M_Rtotal_e">
+  <data key="d0">[*][C](=[O])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_Rtotal_e.png</data>
+</node>
+<node id="C_M_maglinl_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_maglinl_hs_e.png</data>
+</node>
+<node id="C_M_magole_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_magole_hs_e.png</data>
+</node>
+<node id="C_M_magpalm_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_magpalm_hs_e.png</data>
+</node>
+<node id="C_M_magste_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_magste_hs_e.png</data>
+</node>
+<node id="C_M_magarachi_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_magarachi_hs_e.png</data>
+</node>
+<node id="C_M_pcholmyr_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholmyr_hs_c.png</data>
+</node>
+<node id="C_M_pcholole_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholole_hs_c.png</data>
+</node>
+<node id="C_M_peole_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_peole_hs_c.png</data>
+</node>
+<node id="C_M_pcholpalme_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholpalme_hs_c.png</data>
+</node>
+<node id="C_M_pcholpalm_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholpalm_hs_c.png</data>
+</node>
+<node id="C_M_pepalm_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pepalm_hs_c.png</data>
+</node>
+<node id="C_M_pailpalm_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([O-])[O][C@@H]1[C@H]([OH])[C@H]([OH])[C@@H]([OH])[C@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pailpalm_hs_c.png</data>
+</node>
+<node id="C_M_pcholste_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholste_hs_c.png</data>
+</node>
+<node id="C_M_pchol2linl_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH]([CH2][OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pchol2linl_hs_c.png</data>
+</node>
+<node id="C_M_pe2linl_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][C@@H]([CH2][OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe2linl_hs_c.png</data>
+</node>
+<node id="C_M_pchol2ole_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH]([CH2][OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pchol2ole_hs_c.png</data>
+</node>
+<node id="C_M_pchol2palm_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][C@H]([CH2][OH])[CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pchol2palm_hs_c.png</data>
+</node>
+<node id="C_M_pcholn15_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn15_hs_c.png</data>
+</node>
+<node id="C_M_pcholar_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholar_hs_c.png</data>
+</node>
+<node id="C_M_pcholn183_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn183_hs_c.png</data>
+</node>
+<node id="C_M_pcholn1836_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn1836_hs_c.png</data>
+</node>
+<node id="C_M_pcholn19_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn19_hs_c.png</data>
+</node>
+<node id="C_M_pcholn201_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn201_hs_c.png</data>
+</node>
+<node id="C_M_pcholn204_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn204_hs_c.png</data>
+</node>
+<node id="C_M_pcholn205_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn205_hs_c.png</data>
+</node>
+<node id="C_M_pcholn224_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn224_hs_c.png</data>
+</node>
+<node id="C_M_pcholn225_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn225_hs_c.png</data>
+</node>
+<node id="C_M_pcholn2254_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn2254_hs_c.png</data>
+</node>
+<node id="C_M_pcholn226_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]\[CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn226_hs_c.png</data>
+</node>
+<node id="C_M_pear_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pear_hs_c.png</data>
+</node>
+<node id="C_M_pe203_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe203_hs_c.png</data>
+</node>
+<node id="C_M_pe224_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe224_hs_c.png</data>
+</node>
+<node id="C_M_pedh203_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pedh203_hs_c.png</data>
+</node>
+<node id="C_M_pe12_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe12_hs_c.png</data>
+</node>
+<node id="C_M_pe14_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe14_hs_c.png</data>
+</node>
+<node id="C_M_pe161_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe161_hs_c.png</data>
+</node>
+<node id="C_M_pe13_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe13_hs_c.png</data>
+</node>
+<node id="C_M_pe15_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][C@@H]([CH2][OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe15_hs_c.png</data>
+</node>
+<node id="C_M_pe17_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe17_hs_c.png</data>
+</node>
+<node id="C_M_pcholn203_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn203_hs_c.png</data>
+</node>
+<node id="C_M_pailar_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([O-])[O][C@@H]1[C@H]([OH])[C@H]([OH])[C@@H]([OH])[C@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pailar_hs_c.png</data>
+</node>
+<node id="C_M_pcholn24_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn24_hs_c.png</data>
+</node>
+<node id="C_M_pcholn261_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn261_hs_c.png</data>
+</node>
+<node id="C_M_pcholn281_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn281_hs_c.png</data>
+</node>
+<node id="C_M_pcholn28_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholn28_hs_c.png</data>
+</node>
+<node id="C_M_pcholdoc_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholdoc_hs_c.png</data>
+</node>
+<node id="C_M_pcholeic_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholeic_hs_c.png</data>
+</node>
+<node id="C_M_pcholet_hs_c">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholet_hs_c.png</data>
+</node>
+<node id="C_M_pcholhep_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pcholhep_hs_c.png</data>
+</node>
+<node id="C_M_pchollinl_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][N+]([CH3])([CH3])[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pchollinl_hs_c.png</data>
+</node>
+<node id="C_M_pelinl_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pelinl_hs_c.png</data>
+</node>
+<node id="C_M_glyc2p_c">
+  <data key="d0">[O]=[P]([O-])([O-])[O][CH]([CH2][OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyc2p_c.png</data>
+</node>
+<node id="C_M_pear_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pear_hs_e.png</data>
+</node>
+<node id="C_M_aracheth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][C](=[O])[O][CH2][CH2][NH3+]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_aracheth_e.png</data>
+</node>
+<node id="C_M_pa_hs_e">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O-])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pa_hs_e.png</data>
+</node>
+<node id="C_M_pe12_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe12_hs_e.png</data>
+</node>
+<node id="C_M_didecaeth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_didecaeth_e.png</data>
+</node>
+<node id="C_M_pedh203_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pedh203_hs_e.png</data>
+</node>
+<node id="C_M_diholineth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_diholineth_e.png</data>
+</node>
+<node id="C_M_docohxeth_e">
+  <data key="d0">[CH3][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_docohxeth_e.png</data>
+</node>
+<node id="C_M_pe224_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe224_hs_e.png</data>
+</node>
+<node id="C_M_docteteth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_docteteth_e.png</data>
+</node>
+<node id="C_M_pe15_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][C@@H]([CH2][OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe15_hs_e.png</data>
+</node>
+<node id="C_M_hepdeceth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_hepdeceth_e.png</data>
+</node>
+<node id="C_M_pe161_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe161_hs_e.png</data>
+</node>
+<node id="C_M_hexdeceeth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_hexdeceeth_e.png</data>
+</node>
+<node id="C_M_peole_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_peole_hs_e.png</data>
+</node>
+<node id="C_M_oleth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_oleth_e.png</data>
+</node>
+<node id="C_M_pelinl_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]/[CH2]/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pelinl_hs_e.png</data>
+</node>
+<node id="C_M_lineth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_lineth_e.png</data>
+</node>
+<node id="C_M_pendecaeth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pendecaeth_e.png</data>
+</node>
+<node id="C_M_pepalm_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pepalm_hs_e.png</data>
+</node>
+<node id="C_M_pmeth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pmeth_e.png</data>
+</node>
+<node id="C_M_peste_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][C@H]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_peste_hs_e.png</data>
+</node>
+<node id="C_M_steeth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_steeth_e.png</data>
+</node>
+<node id="C_M_tetdecaeth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_tetdecaeth_e.png</data>
+</node>
+<node id="C_M_pe13_hs_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][CH2][NH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pe13_hs_e.png</data>
+</node>
+<node id="C_M_trideceth_e">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][C]([OH])=[N][CH2][CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_trideceth_e.png</data>
+</node>
+<node id="C_M_dhap_m">
+  <data key="d0">[O]=[C]([CH2][OH])[CH2][O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dhap_m.png</data>
+</node>
+<node id="C_M_nadh_m">
+  <data key="d0">[NH]=[C]([O-])[C]1=[CH][N]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][CH2][C@H]3[O][C@@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@H]([OH])[C@@H]3[OH])[C@@H]([OH])[C@H]2[OH])[CH]=[CH][CH2]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nadh_m.png</data>
+</node>
+<node id="C_M_nad_m">
+  <data key="d0">[NH]=[C]([O-])[c]1[cH][cH][cH][n+]([C@@H]2[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([O-])[O][CH2][C@H]3[O][C@@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@H]([OH])[C@@H]3[OH])[C@@H]([OH])[C@H]2[OH])[cH]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nad_m.png</data>
+</node>
+<node id="C_M_co2_c">
+  <data key="d0">[O]=[C]=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_co2_c.png</data>
+</node>
+<node id="C_M_h2o_m">
+  <data key="d0">[OH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h2o_m.png</data>
+</node>
+<node id="C_M_pgp_hs_m">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O][CH2][CH]([OH])[CH2][O][P](=[O])([O-])[O-])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pgp_hs_m.png</data>
+</node>
+<node id="C_M_pglyc_hs_m">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([O-])[O][CH2][CH]([OH])[CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pglyc_hs_m.png</data>
+</node>
+<node id="C_M_pi_m">
+  <data key="d0">[O]=[P]([O-])([O-])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_pi_m.png</data>
+</node>
+<node id="C_M_alpa_hs_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_alpa_hs_c.png</data>
+</node>
+<node id="C_M_lnlccoa_c">
+  <data key="d0">[CH3][CH2][CH2][CH2][CH2]/[CH]=[CH]\[CH2]/[CH]=[CH]\[CH2][CH2][CH2][CH2][CH2][CH2][CH2][C](=[O])[S][CH2][CH2][N]=[C]([O-])[CH2][CH2][N]=[C]([O-])[C@H]([OH])[C]([CH3])([CH3])[CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@H]1[O][C@@H]([n]2[cH][n][c]3[c]([NH2])[n][cH][n][c]32)[C@H]([OH])[C@@H]1[O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_lnlccoa_c.png</data>
+</node>
+<node id="C_M_dhap_c">
+  <data key="d0">[O]=[C]([CH2][OH])[CH2][O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dhap_c.png</data>
+</node>
+<node id="C_M_nadh_c">
+  <data key="d0">[NH]=[C]([O-])[C]1=[CH][N]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][CH2][C@H]3[O][C@@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@H]([OH])[C@@H]3[OH])[C@@H]([OH])[C@H]2[OH])[CH]=[CH][CH2]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nadh_c.png</data>
+</node>
+<node id="C_M_nad_c">
+  <data key="d0">[NH]=[C]([O-])[c]1[cH][cH][cH][n+]([C@@H]2[O][C@H]([CH2][O][P](=[O])([OH])[O][P](=[O])([O-])[O][CH2][C@H]3[O][C@@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@H]([OH])[C@@H]3[OH])[C@@H]([OH])[C@H]2[OH])[cH]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_nad_c.png</data>
+</node>
+<node id="C_M_chsterol_e">
+  <data key="d0">[CH3][CH]([CH3])[CH2][CH2][CH2][C@@H]([CH3])[C@H]1[CH2][CH2][C@H]2[C@@H]3[CH2][CH]=[C]4[CH2][C@@H]([OH])[CH2][CH2][C@]4([CH3])[C@H]3[CH2][CH2][C@]12[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_chsterol_e.png</data>
+</node>
+<node id="C_M_tag_hs_e">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][C]([*])=[O])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_tag_hs_e.png</data>
+</node>
+<node id="C_M_glyc_e">
+  <data key="d0">[OH][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_glyc_e.png</data>
+</node>
+<node id="C_M_chsterol_c">
+  <data key="d0">[CH3][CH]([CH3])[CH2][CH2][CH2][C@@H]([CH3])[C@H]1[CH2][CH2][C@H]2[C@@H]3[CH2][CH]=[C]4[CH2][C@@H]([OH])[CH2][CH2][C@]4([CH3])[C@H]3[CH2][CH2][C@]12[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_chsterol_c.png</data>
+</node>
+<node id="C_M_sphmyln_hs_c">
+  <data key="d0">[*][C](=[O])[NH][C@@H]([CH2][O][P](=[O])([O-])[O][CH2][CH2][N+]([CH3])([CH3])[CH3])[C@H]([OH])/[CH]=[CH]/[CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH2][CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_sphmyln_hs_c.png</data>
+</node>
+<node id="C_M_M02956_e">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][C]([*])=[O])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_M02956_e.png</data>
+</node>
+<node id="C_M_M00234_e">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_M00234_e.png</data>
+</node>
+<node id="C_M_M00503_e">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_M00503_e.png</data>
+</node>
+<node id="C_M_fad_c">
+  <data key="d0">[CH3][c]1[cH][c]2[n][c]3[c]([O-])[n][c](=[O])[n][c]-3[n]([CH2][C@H]([OH])[C@H]([OH])[C@H]([OH])[CH2][O][P](=[O])([O-])[O][P](=[O])([OH])[O][CH2][C@H]3[O][C@@H]([n]4[cH][n][c]5[c]([NH2])[n][cH][n][c]54)[C@H]([OH])[C@@H]3[OH])[c]2[cH][c]1[CH3]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_fad_c.png</data>
+</node>
+<node id="C_M_fadh2_c">
+  <data key="d0">[CH3][c]1[cH][c]2[c]([cH][c]1[CH3])[N]([CH2][C@H]([OH])[C@H]([OH])[C@H]([OH])[CH2][O][P](=[O])([OH])[O][P](=[O])([OH])[O][CH2][C@H]1[O][C@@H]([n]3[cH][n][c]4[c]([NH2])[n][cH][n][c]43)[C@H]([OH])[C@@H]1[OH])[c]1[n][c]([O-])[n][c]([O-])[c]1[NH]2</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_fadh2_c.png</data>
+</node>
+<node id="C_M_cmp_m">
+  <data key="d0">[NH]=[c]1[cH][cH][n]([C@@H]2[O][C@H]([CH2][O][P](=[O])([O-])[OH])[C@@H]([OH])[C@H]2[OH])[c]([O-])[n]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_cmp_m.png</data>
+</node>
+<node id="C_M_clpn_hs_m">
+  <data key="d0">[*][C](=[O])[O][CH2][C@H]([CH2][O][P](=[O])([OH])[O][CH2][CH]([OH])[CH2][O][P](=[O])([OH])[O][CH2][C@@H]([CH2][O][C]([*])=[O])[O][C]([*])=[O])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_clpn_hs_m.png</data>
+</node>
+<node id="C_M_HC02042_c">
+  <data key="d0">[*][C](=[O])[O][CH2][C@@H]([OH])[CH2][O][P](=[O])([OH])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02042_c.png</data>
+</node>
+<node id="C_M_HC02054_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([OH])[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02054_c.png</data>
+</node>
+<node id="C_M_HC02050_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([OH])[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02050_c.png</data>
+</node>
+<node id="C_M_HC02056_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02056_c.png</data>
+</node>
+<node id="C_M_HC02051_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([OH])[OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02051_c.png</data>
+</node>
+<node id="C_M_HC02057_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02057_c.png</data>
+</node>
+<node id="C_M_HC02060_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][OH])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02060_c.png</data>
+</node>
+<node id="C_M_xolest2_hs_c">
+  <data key="d0">[*][C](=[O])[O][C@H]1[CH2][CH2][C@@]2([CH3])[C](=[CH][CH2][CH]3[CH]4[CH2][CH2][CH]([C@H]([CH3])[CH2][CH2][CH2][CH]([CH3])[CH3])[C@@]4([CH3])[CH2][CH2][CH]32)[CH2]1</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_xolest2_hs_c.png</data>
+</node>
+<node id="C_M_M02686_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][NH][CH3])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_M02686_c.png</data>
+</node>
+<node id="C_M_M02758_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([CH2][O][P](=[O])([OH])[O][CH2][CH2][N]([CH3])[CH3])[O][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_M02758_c.png</data>
+</node>
+<node id="C_M_HC02070_c">
+  <data key="d0">[*][C](=[O])[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02070_c.png</data>
+</node>
+<node id="C_M_HC02076_c">
+  <data key="d0">[*][C](=[O])[O][CH2][CH]([OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_HC02076_c.png</data>
+</node>
+<node id="C_M_atp_e">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_atp_e.png</data>
+</node>
+<node id="C_M_dha_e">
+  <data key="d0">[O]=[C]([CH2][OH])[CH2][OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dha_e.png</data>
+</node>
+<node id="C_M_adp_e">
+  <data key="d0">[NH2][c]1[n][cH][n][c]2[c]1[n][cH][n]2[C@@H]1[O][C@H]([CH2][O][P](=[O])([O-])[O][P](=[O])([O-])[O-])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_adp_e.png</data>
+</node>
+<node id="C_M_dhap_e">
+  <data key="d0">[O]=[C]([CH2][OH])[CH2][O][P](=[O])([O-])[O-]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_dhap_e.png</data>
+</node>
+<node id="R_ACHEe">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CDIPTr">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CDS">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CDSm">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CEPTC">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CEPTE">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CHAT">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CHATn">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CHLP">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CHLPCTD">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_CHOLK">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_ETHAK">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_ETHP">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_GLYKm">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_LPASE">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PAFH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PAFHe">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PAFS">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PETHCT">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PGPPT">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PI4P5K">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PIK4">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PLA2_2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PLA2_2e">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_r0186">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_ALCD19y">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_r0480">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SPHPL">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_RE3267E">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_RE3301C_1">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS1">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS10">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS11">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS12">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS16">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS13">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS14">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS15">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS3">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS4">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS5">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS6">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS7">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS8">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_SMS9">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_MAGLINL_HSe">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_MAGOLE_HSe">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_LPS5e">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_LPS6e">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_LPS7e">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLMYR_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLOLE_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEOLE_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLPALME_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLPALM_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEPALM_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PAILPALM_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLSTE_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOL2LINL_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PE2LINL_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOL2OLE_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOL2PALM_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN15_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLAR_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN183_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN1836_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN19_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN201_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN204_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN205_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN224_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN225_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN2254_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN226_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEAR_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PE203_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PE224_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH203_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH12_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH14_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH161_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH13_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH15_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEDH17_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN203_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PAILAR_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN24_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN261_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN281_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLN28_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLDOC_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLDEIC_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLDET_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLHEP_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PCHOLLINL_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PELINL_HSPLA2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_GPDDACHOL">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_ARACHETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_DIDECAETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_DIHOLINETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_DOCTETETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HEPDECETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HEXDECEETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_OLEETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PELINETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PENDECAETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PEPALM">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_STEETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_TETDECAETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_TRIDECETH">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_G3PD1irm">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PSDm_hsc">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_PGPP_hsc">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_AGPAT4">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_G3PD1ir">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_GLYK">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_GPDDA1">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_G3PD2">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_G3PD">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0582">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0586">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0597">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0598">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0601">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0614">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0625">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0629">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0634">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0641">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0642">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_ETHAAL">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0653">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0654">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0657">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0672">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_0678">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_7755">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_HMR_9805">
+  <data key="d3">reaction</data>
+</node>
+<edge source="C_M_ach_e" target="R_ACHEe"/>
+<edge source="C_M_h2o_e" target="R_ACHEe"/>
+<edge source="C_M_h2o_e" target="R_PAFHe"/>
+<edge source="C_M_h2o_e" target="R_PLA2_2e"/>
+<edge source="C_M_h2o_e" target="R_MAGLINL_HSe"/>
+<edge source="C_M_h2o_e" target="R_MAGOLE_HSe"/>
+<edge source="C_M_h2o_e" target="R_LPS5e"/>
+<edge source="C_M_h2o_e" target="R_LPS6e"/>
+<edge source="C_M_h2o_e" target="R_LPS7e"/>
+<edge source="C_M_h2o_e" target="R_ARACHETH"/>
+<edge source="C_M_h2o_e" target="R_DIDECAETH"/>
+<edge source="C_M_h2o_e" target="R_DIHOLINETH"/>
+<edge source="C_M_h2o_e" target="R_DOCTETETH"/>
+<edge source="C_M_h2o_e" target="R_HEPDECETH"/>
+<edge source="C_M_h2o_e" target="R_HEXDECEETH"/>
+<edge source="C_M_h2o_e" target="R_OLEETH"/>
+<edge source="C_M_h2o_e" target="R_PELINETH"/>
+<edge source="C_M_h2o_e" target="R_PENDECAETH"/>
+<edge source="C_M_h2o_e" target="R_PEPALM"/>
+<edge source="C_M_h2o_e" target="R_STEETH"/>
+<edge source="C_M_h2o_e" target="R_TETDECAETH"/>
+<edge source="C_M_h2o_e" target="R_TRIDECETH"/>
+<edge source="C_M_ac_e" target="R_ACHEe"/>
+<edge source="C_M_ac_e" target="R_PAFHe"/>
+<edge source="C_M_chol_e" target="R_ACHEe"/>
+<edge source="C_M_h_e" target="R_ACHEe"/>
+<edge source="C_M_h_e" target="R_PAFHe"/>
+<edge source="C_M_h_e" target="R_PLA2_2e"/>
+<edge source="C_M_h_e" target="R_RE3267E"/>
+<edge source="C_M_h_e" target="R_MAGLINL_HSe"/>
+<edge source="C_M_h_e" target="R_MAGOLE_HSe"/>
+<edge source="C_M_h_e" target="R_LPS5e"/>
+<edge source="C_M_h_e" target="R_LPS6e"/>
+<edge source="C_M_h_e" target="R_LPS7e"/>
+<edge source="C_M_h_e" target="R_ARACHETH"/>
+<edge source="C_M_h_e" target="R_HMR_7755"/>
+<edge source="C_M_cdpdag_hs_c" target="R_CDIPTr"/>
+<edge source="C_M_cdpdag_hs_c" target="R_CDS"/>
+<edge source="C_M_cdpdag_hs_c" target="R_PGPPT"/>
+<edge source="C_M_inost_c" target="R_CDIPTr"/>
+<edge source="C_M_cmp_c" target="R_CDIPTr"/>
+<edge source="C_M_cmp_c" target="R_CEPTC"/>
+<edge source="C_M_cmp_c" target="R_CEPTE"/>
+<edge source="C_M_cmp_c" target="R_PGPPT"/>
+<edge source="C_M_cmp_c" target="R_HMR_0614"/>
+<edge source="C_M_cmp_c" target="R_HMR_0625"/>
+<edge source="C_M_h_c" target="R_CDIPTr"/>
+<edge source="C_M_h_c" target="R_CDS"/>
+<edge source="C_M_h_c" target="R_CEPTC"/>
+<edge source="C_M_h_c" target="R_CEPTE"/>
+<edge source="C_M_h_c" target="R_CHLPCTD"/>
+<edge source="C_M_h_c" target="R_CHOLK"/>
+<edge source="C_M_h_c" target="R_ETHAK"/>
+<edge source="C_M_h_c" target="R_LPASE"/>
+<edge source="C_M_h_c" target="R_PAFH"/>
+<edge source="C_M_h_c" target="R_PETHCT"/>
+<edge source="C_M_h_c" target="R_PGPPT"/>
+<edge source="C_M_h_c" target="R_PI4P5K"/>
+<edge source="C_M_h_c" target="R_PIK4"/>
+<edge source="C_M_h_c" target="R_PLA2_2"/>
+<edge source="C_M_h_c" target="R_ALCD19y"/>
+<edge source="C_M_h_c" target="R_r0480"/>
+<edge source="C_M_h_c" target="R_RE3301C_1"/>
+<edge source="C_M_h_c" target="R_PCHOLMYR_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLOLE_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEOLE_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLPALME_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLPALM_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEPALM_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PAILPALM_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLSTE_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOL2LINL_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PE2LINL_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOL2OLE_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOL2PALM_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN15_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLAR_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN183_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN1836_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN19_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN201_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN204_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN205_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN224_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN225_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN2254_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN226_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEAR_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PE203_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PE224_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH203_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH12_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH14_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH161_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH13_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH15_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PEDH17_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN203_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PAILAR_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN24_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN261_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN281_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLN28_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLDOC_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLDEIC_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLDET_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLHEP_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PCHOLLINL_HSPLA2"/>
+<edge source="C_M_h_c" target="R_PELINL_HSPLA2"/>
+<edge source="C_M_h_c" target="R_GPDDACHOL"/>
+<edge source="C_M_h_c" target="R_PSDm_hsc"/>
+<edge source="C_M_h_c" target="R_G3PD1ir"/>
+<edge source="C_M_h_c" target="R_GLYK"/>
+<edge source="C_M_h_c" target="R_GPDDA1"/>
+<edge source="C_M_h_c" target="R_G3PD2"/>
+<edge source="C_M_h_c" target="R_HMR_0614"/>
+<edge source="C_M_h_c" target="R_HMR_0625"/>
+<edge source="C_M_h_c" target="R_HMR_0629"/>
+<edge source="C_M_h_c" target="R_HMR_0641"/>
+<edge source="C_M_h_c" target="R_HMR_0642"/>
+<edge source="C_M_h_c" target="R_HMR_0653"/>
+<edge source="C_M_h_c" target="R_HMR_0654"/>
+<edge source="C_M_h_c" target="R_HMR_0678"/>
+<edge source="C_M_h_c" target="R_HMR_9805"/>
+<edge source="C_M_pail_hs_c" target="R_CDIPTr"/>
+<edge source="C_M_pail_hs_c" target="R_PIK4"/>
+<edge source="C_M_pail_hs_c" target="R_PAILPALM_HSPLA2"/>
+<edge source="C_M_pail_hs_c" target="R_PAILAR_HSPLA2"/>
+<edge source="C_M_ctp_c" target="R_CDS"/>
+<edge source="C_M_ctp_c" target="R_CHLPCTD"/>
+<edge source="C_M_ctp_c" target="R_PETHCT"/>
+<edge source="C_M_pa_hs_c" target="R_CDS"/>
+<edge source="C_M_pa_hs_c" target="R_RE3301C_1"/>
+<edge source="C_M_pa_hs_c" target="R_AGPAT4"/>
+<edge source="C_M_ppi_c" target="R_CDS"/>
+<edge source="C_M_ppi_c" target="R_CHLPCTD"/>
+<edge source="C_M_ppi_c" target="R_PETHCT"/>
+<edge source="C_M_ctp_m" target="R_CDSm"/>
+<edge source="C_M_h_m" target="R_CDSm"/>
+<edge source="C_M_h_m" target="R_GLYKm"/>
+<edge source="C_M_h_m" target="R_G3PD1irm"/>
+<edge source="C_M_h_m" target="R_HMR_0582"/>
+<edge source="C_M_h_m" target="R_HMR_0586"/>
+<edge source="C_M_pa_hs_m" target="R_CDSm"/>
+<edge source="C_M_cdpdag_hs_m" target="R_CDSm"/>
+<edge source="C_M_cdpdag_hs_m" target="R_HMR_0582"/>
+<edge source="C_M_cdpdag_hs_m" target="R_HMR_0586"/>
+<edge source="C_M_ppi_m" target="R_CDSm"/>
+<edge source="C_M_cdpchol_c" target="R_CEPTC"/>
+<edge source="C_M_cdpchol_c" target="R_CHLPCTD"/>
+<edge source="C_M_cdpchol_c" target="R_HMR_0625"/>
+<edge source="C_M_dag_hs_c" target="R_CEPTC"/>
+<edge source="C_M_dag_hs_c" target="R_CEPTE"/>
+<edge source="C_M_dag_hs_c" target="R_SMS1"/>
+<edge source="C_M_dag_hs_c" target="R_SMS10"/>
+<edge source="C_M_dag_hs_c" target="R_SMS11"/>
+<edge source="C_M_dag_hs_c" target="R_SMS12"/>
+<edge source="C_M_dag_hs_c" target="R_SMS16"/>
+<edge source="C_M_dag_hs_c" target="R_SMS13"/>
+<edge source="C_M_dag_hs_c" target="R_SMS14"/>
+<edge source="C_M_dag_hs_c" target="R_SMS15"/>
+<edge source="C_M_dag_hs_c" target="R_SMS2"/>
+<edge source="C_M_dag_hs_c" target="R_SMS3"/>
+<edge source="C_M_dag_hs_c" target="R_SMS4"/>
+<edge source="C_M_dag_hs_c" target="R_SMS5"/>
+<edge source="C_M_dag_hs_c" target="R_SMS6"/>
+<edge source="C_M_dag_hs_c" target="R_SMS7"/>
+<edge source="C_M_dag_hs_c" target="R_SMS8"/>
+<edge source="C_M_dag_hs_c" target="R_SMS9"/>
+<edge source="C_M_pchol_hs_c" target="R_CEPTC"/>
+<edge source="C_M_pchol_hs_c" target="R_PLA2_2"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS1"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS10"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS11"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS12"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS16"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS13"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS14"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS15"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS2"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS3"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS4"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS5"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS6"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS7"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS8"/>
+<edge source="C_M_pchol_hs_c" target="R_SMS9"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLMYR_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLOLE_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLPALME_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLPALM_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLSTE_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOL2LINL_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOL2OLE_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOL2PALM_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN15_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLAR_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN183_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN1836_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN19_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN201_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN204_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN205_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN224_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN225_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN2254_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN226_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN203_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN24_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN261_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN281_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLN28_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLDOC_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLDEIC_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLDET_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLHEP_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_PCHOLLINL_HSPLA2"/>
+<edge source="C_M_pchol_hs_c" target="R_HMR_0625"/>
+<edge source="C_M_pchol_hs_c" target="R_HMR_0629"/>
+<edge source="C_M_pchol_hs_c" target="R_HMR_0634"/>
+<edge source="C_M_pchol_hs_c" target="R_HMR_0657"/>
+<edge source="C_M_cdpea_c" target="R_CEPTE"/>
+<edge source="C_M_cdpea_c" target="R_PETHCT"/>
+<edge source="C_M_cdpea_c" target="R_HMR_0614"/>
+<edge source="C_M_pe_hs_c" target="R_CEPTE"/>
+<edge source="C_M_pe_hs_c" target="R_PEOLE_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEPALM_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PE2LINL_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEAR_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PE203_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PE224_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH203_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH12_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH14_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH161_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH13_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH15_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PEDH17_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PELINL_HSPLA2"/>
+<edge source="C_M_pe_hs_c" target="R_PSDm_hsc"/>
+<edge source="C_M_pe_hs_c" target="R_HMR_0614"/>
+<edge source="C_M_pe_hs_c" target="R_HMR_0642"/>
+<edge source="C_M_pe_hs_c" target="R_HMR_0653"/>
+<edge source="C_M_accoa_c" target="R_CHAT"/>
+<edge source="C_M_accoa_c" target="R_PAFS"/>
+<edge source="C_M_chol_c" target="R_CHAT"/>
+<edge source="C_M_chol_c" target="R_CHLP"/>
+<edge source="C_M_chol_c" target="R_CHOLK"/>
+<edge source="C_M_chol_c" target="R_GPDDACHOL"/>
+<edge source="C_M_chol_c" target="R_GPDDA1"/>
+<edge source="C_M_chol_c" target="R_HMR_0629"/>
+<edge source="C_M_chol_c" target="R_HMR_0641"/>
+<edge source="C_M_ach_c" target="R_CHAT"/>
+<edge source="C_M_ach_c" target="R_HMR_0641"/>
+<edge source="C_M_coa_c" target="R_CHAT"/>
+<edge source="C_M_coa_c" target="R_PAFS"/>
+<edge source="C_M_coa_c" target="R_AGPAT4"/>
+<edge source="C_M_accoa_n" target="R_CHATn"/>
+<edge source="C_M_chol_n" target="R_CHATn"/>
+<edge source="C_M_ach_n" target="R_CHATn"/>
+<edge source="C_M_coa_n" target="R_CHATn"/>
+<edge source="C_M_cholp_c" target="R_CHLP"/>
+<edge source="C_M_cholp_c" target="R_CHLPCTD"/>
+<edge source="C_M_cholp_c" target="R_CHOLK"/>
+<edge source="C_M_cholp_c" target="R_HMR_9805"/>
+<edge source="C_M_h2o_c" target="R_CHLP"/>
+<edge source="C_M_h2o_c" target="R_ETHP"/>
+<edge source="C_M_h2o_c" target="R_LPASE"/>
+<edge source="C_M_h2o_c" target="R_PAFH"/>
+<edge source="C_M_h2o_c" target="R_PLA2_2"/>
+<edge source="C_M_h2o_c" target="R_r0186"/>
+<edge source="C_M_h2o_c" target="R_RE3301C_1"/>
+<edge source="C_M_h2o_c" target="R_PCHOLMYR_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLOLE_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEOLE_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLPALME_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLPALM_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEPALM_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PAILPALM_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLSTE_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOL2LINL_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PE2LINL_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOL2OLE_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOL2PALM_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN15_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLAR_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN183_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN1836_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN19_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN201_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN204_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN205_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN224_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN225_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN2254_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN226_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEAR_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PE203_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PE224_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH203_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH12_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH14_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH161_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH13_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH15_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PEDH17_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN203_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PAILAR_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN24_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN261_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN281_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLN28_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLDOC_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLDEIC_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLDET_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLHEP_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PCHOLLINL_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_PELINL_HSPLA2"/>
+<edge source="C_M_h2o_c" target="R_GPDDACHOL"/>
+<edge source="C_M_h2o_c" target="R_GPDDA1"/>
+<edge source="C_M_h2o_c" target="R_HMR_0597"/>
+<edge source="C_M_h2o_c" target="R_HMR_0598"/>
+<edge source="C_M_h2o_c" target="R_HMR_0601"/>
+<edge source="C_M_h2o_c" target="R_HMR_0629"/>
+<edge source="C_M_h2o_c" target="R_HMR_0641"/>
+<edge source="C_M_h2o_c" target="R_HMR_0642"/>
+<edge source="C_M_h2o_c" target="R_HMR_0672"/>
+<edge source="C_M_h2o_c" target="R_HMR_9805"/>
+<edge source="C_M_pi_c" target="R_CHLP"/>
+<edge source="C_M_pi_c" target="R_ETHP"/>
+<edge source="C_M_pi_c" target="R_r0186"/>
+<edge source="C_M_pi_c" target="R_HMR_0597"/>
+<edge source="C_M_pi_c" target="R_HMR_0598"/>
+<edge source="C_M_pi_c" target="R_HMR_0601"/>
+<edge source="C_M_atp_c" target="R_CHOLK"/>
+<edge source="C_M_atp_c" target="R_ETHAK"/>
+<edge source="C_M_atp_c" target="R_PI4P5K"/>
+<edge source="C_M_atp_c" target="R_PIK4"/>
+<edge source="C_M_atp_c" target="R_GLYK"/>
+<edge source="C_M_atp_c" target="R_HMR_0678"/>
+<edge source="C_M_adp_c" target="R_CHOLK"/>
+<edge source="C_M_adp_c" target="R_ETHAK"/>
+<edge source="C_M_adp_c" target="R_PI4P5K"/>
+<edge source="C_M_adp_c" target="R_PIK4"/>
+<edge source="C_M_adp_c" target="R_GLYK"/>
+<edge source="C_M_adp_c" target="R_HMR_0678"/>
+<edge source="C_M_etha_c" target="R_ETHAK"/>
+<edge source="C_M_etha_c" target="R_ETHP"/>
+<edge source="C_M_etha_c" target="R_HMR_0642"/>
+<edge source="C_M_etha_c" target="R_ETHAAL"/>
+<edge source="C_M_ethamp_c" target="R_ETHAK"/>
+<edge source="C_M_ethamp_c" target="R_ETHP"/>
+<edge source="C_M_ethamp_c" target="R_PETHCT"/>
+<edge source="C_M_ethamp_c" target="R_r0186"/>
+<edge source="C_M_ethamp_c" target="R_r0480"/>
+<edge source="C_M_ethamp_c" target="R_SPHPL"/>
+<edge source="C_M_atp_m" target="R_GLYKm"/>
+<edge source="C_M_glyc_m" target="R_GLYKm"/>
+<edge source="C_M_adp_m" target="R_GLYKm"/>
+<edge source="C_M_glyc3p_m" target="R_GLYKm"/>
+<edge source="C_M_glyc3p_m" target="R_G3PD1irm"/>
+<edge source="C_M_glyc3p_m" target="R_HMR_0582"/>
+<edge source="C_M_lpchol_hs_c" target="R_LPASE"/>
+<edge source="C_M_lpchol_hs_c" target="R_PLA2_2"/>
+<edge source="C_M_lpchol_hs_c" target="R_HMR_0634"/>
+<edge source="C_M_Rtotal_c" target="R_LPASE"/>
+<edge source="C_M_g3pc_c" target="R_LPASE"/>
+<edge source="C_M_g3pc_c" target="R_GPDDACHOL"/>
+<edge source="C_M_g3pc_c" target="R_GPDDA1"/>
+<edge source="C_M_g3pc_c" target="R_HMR_9805"/>
+<edge source="C_M_paf_hs_c" target="R_PAFH"/>
+<edge source="C_M_paf_hs_c" target="R_PAFS"/>
+<edge source="C_M_ac_c" target="R_PAFH"/>
+<edge source="C_M_ac_c" target="R_HMR_0641"/>
+<edge source="C_M_ak2lgchol_hs_c" target="R_PAFH"/>
+<edge source="C_M_ak2lgchol_hs_c" target="R_PAFS"/>
+<edge source="C_M_paf_hs_e" target="R_PAFHe"/>
+<edge source="C_M_ak2lgchol_hs_e" target="R_PAFHe"/>
+<edge source="C_M_glyc3p_c" target="R_PGPPT"/>
+<edge source="C_M_glyc3p_c" target="R_G3PD1ir"/>
+<edge source="C_M_glyc3p_c" target="R_GLYK"/>
+<edge source="C_M_glyc3p_c" target="R_GPDDA1"/>
+<edge source="C_M_glyc3p_c" target="R_G3PD2"/>
+<edge source="C_M_glyc3p_c" target="R_G3PD"/>
+<edge source="C_M_pgp_hs_c" target="R_PGPPT"/>
+<edge source="C_M_pail4p_hs_c" target="R_PI4P5K"/>
+<edge source="C_M_pail4p_hs_c" target="R_PIK4"/>
+<edge source="C_M_pail45p_hs_c" target="R_PI4P5K"/>
+<edge source="C_M_Rtotal2_c" target="R_PLA2_2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLMYR_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLOLE_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEOLE_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLPALME_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLPALM_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEPALM_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PAILPALM_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLSTE_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOL2LINL_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PE2LINL_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOL2OLE_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOL2PALM_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN15_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLAR_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN183_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN1836_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN19_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN201_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN204_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN205_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN224_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN225_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN2254_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN226_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEAR_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PE203_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PE224_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH203_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH12_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH14_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH161_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH13_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH15_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PEDH17_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN203_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PAILAR_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN24_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN261_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN281_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLN28_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLDOC_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLDEIC_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLDET_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLHEP_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PCHOLLINL_HSPLA2"/>
+<edge source="C_M_Rtotal2_c" target="R_PELINL_HSPLA2"/>
+<edge source="C_M_pchol_hs_e" target="R_PLA2_2e"/>
+<edge source="C_M_Rtotal2_e" target="R_PLA2_2e"/>
+<edge source="C_M_lpchol_hs_e" target="R_PLA2_2e"/>
+<edge source="C_M_acald_c" target="R_r0186"/>
+<edge source="C_M_acald_c" target="R_ETHAAL"/>
+<edge source="C_M_nh4_c" target="R_r0186"/>
+<edge source="C_M_nh4_c" target="R_ETHAAL"/>
+<edge source="C_M_glyald_c" target="R_ALCD19y"/>
+<edge source="C_M_nadph_c" target="R_ALCD19y"/>
+<edge source="C_M_nadph_c" target="R_G3PD2"/>
+<edge source="C_M_glyc_c" target="R_ALCD19y"/>
+<edge source="C_M_glyc_c" target="R_GLYK"/>
+<edge source="C_M_glyc_c" target="R_HMR_9805"/>
+<edge source="C_M_nadp_c" target="R_ALCD19y"/>
+<edge source="C_M_nadp_c" target="R_G3PD2"/>
+<edge source="C_M_amet_c" target="R_r0480"/>
+<edge source="C_M_amet_c" target="R_HMR_0653"/>
+<edge source="C_M_amet_c" target="R_HMR_0654"/>
+<edge source="C_M_amet_c" target="R_HMR_0657"/>
+<edge source="C_M_HC00718_c" target="R_r0480"/>
+<edge source="C_M_ahcys_c" target="R_r0480"/>
+<edge source="C_M_ahcys_c" target="R_HMR_0653"/>
+<edge source="C_M_ahcys_c" target="R_HMR_0654"/>
+<edge source="C_M_ahcys_c" target="R_HMR_0657"/>
+<edge source="C_M_sph1p_c" target="R_SPHPL"/>
+<edge source="C_M_hxdcal_c" target="R_SPHPL"/>
+<edge source="C_M_12dgr120_e" target="R_RE3267E"/>
+<edge source="C_M_cdpea_e" target="R_RE3267E"/>
+<edge source="C_M_cmp_e" target="R_RE3267E"/>
+<edge source="C_M_pe_hs_e" target="R_RE3267E"/>
+<edge source="C_M_ps_hs_c" target="R_RE3301C_1"/>
+<edge source="C_M_ps_hs_c" target="R_PSDm_hsc"/>
+<edge source="C_M_ser__L_c" target="R_RE3301C_1"/>
+<edge source="C_M_crm_hs_c" target="R_SMS1"/>
+<edge source="C_M_crm_hs_c" target="R_SMS10"/>
+<edge source="C_M_crm_hs_c" target="R_SMS11"/>
+<edge source="C_M_crm_hs_c" target="R_SMS12"/>
+<edge source="C_M_crm_hs_c" target="R_SMS16"/>
+<edge source="C_M_crm_hs_c" target="R_SMS13"/>
+<edge source="C_M_crm_hs_c" target="R_SMS14"/>
+<edge source="C_M_crm_hs_c" target="R_SMS15"/>
+<edge source="C_M_crm_hs_c" target="R_SMS2"/>
+<edge source="C_M_crm_hs_c" target="R_SMS3"/>
+<edge source="C_M_crm_hs_c" target="R_SMS4"/>
+<edge source="C_M_crm_hs_c" target="R_SMS5"/>
+<edge source="C_M_crm_hs_c" target="R_SMS6"/>
+<edge source="C_M_crm_hs_c" target="R_SMS7"/>
+<edge source="C_M_crm_hs_c" target="R_SMS8"/>
+<edge source="C_M_crm_hs_c" target="R_SMS9"/>
+<edge source="C_M_sphmyln18114_hs_c" target="R_SMS1"/>
+<edge source="C_M_sphmyln18121_hs_c" target="R_SMS10"/>
+<edge source="C_M_sphmyln181221_hs_c" target="R_SMS11"/>
+<edge source="C_M_sphmyln18122_hs_c" target="R_SMS12"/>
+<edge source="C_M_sphmyln18123_hs_c" target="R_SMS16"/>
+<edge source="C_M_sphmyln180241_hs_c" target="R_SMS13"/>
+<edge source="C_M_sphmyln1824_hs_c" target="R_SMS14"/>
+<edge source="C_M_sphmyln1825_hs_c" target="R_SMS15"/>
+<edge source="C_M_sphmyln18115_hs_c" target="R_SMS2"/>
+<edge source="C_M_sphmyln181161_hs_c" target="R_SMS3"/>
+<edge source="C_M_sphmyln18116_hs_c" target="R_SMS4"/>
+<edge source="C_M_sphmyln18117_hs_c" target="R_SMS5"/>
+<edge source="C_M_sphmyln18118_hs_c" target="R_SMS6"/>
+<edge source="C_M_sphmyln181181_hs_c" target="R_SMS7"/>
+<edge source="C_M_sphmyln181201_hs_c" target="R_SMS8"/>
+<edge source="C_M_sphmyln18120_hs_c" target="R_SMS9"/>
+<edge source="C_M_dag_hs_e" target="R_MAGLINL_HSe"/>
+<edge source="C_M_dag_hs_e" target="R_MAGOLE_HSe"/>
+<edge source="C_M_dag_hs_e" target="R_LPS5e"/>
+<edge source="C_M_dag_hs_e" target="R_LPS6e"/>
+<edge source="C_M_dag_hs_e" target="R_LPS7e"/>
+<edge source="C_M_Rtotal_e" target="R_MAGLINL_HSe"/>
+<edge source="C_M_Rtotal_e" target="R_MAGOLE_HSe"/>
+<edge source="C_M_Rtotal_e" target="R_LPS5e"/>
+<edge source="C_M_Rtotal_e" target="R_LPS6e"/>
+<edge source="C_M_Rtotal_e" target="R_LPS7e"/>
+<edge source="C_M_maglinl_hs_e" target="R_MAGLINL_HSe"/>
+<edge source="C_M_magole_hs_e" target="R_MAGOLE_HSe"/>
+<edge source="C_M_magpalm_hs_e" target="R_LPS5e"/>
+<edge source="C_M_magste_hs_e" target="R_LPS6e"/>
+<edge source="C_M_magarachi_hs_e" target="R_LPS7e"/>
+<edge source="C_M_pcholmyr_hs_c" target="R_PCHOLMYR_HSPLA2"/>
+<edge source="C_M_pcholole_hs_c" target="R_PCHOLOLE_HSPLA2"/>
+<edge source="C_M_peole_hs_c" target="R_PEOLE_HSPLA2"/>
+<edge source="C_M_pcholpalme_hs_c" target="R_PCHOLPALME_HSPLA2"/>
+<edge source="C_M_pcholpalm_hs_c" target="R_PCHOLPALM_HSPLA2"/>
+<edge source="C_M_pepalm_hs_c" target="R_PEPALM_HSPLA2"/>
+<edge source="C_M_pailpalm_hs_c" target="R_PAILPALM_HSPLA2"/>
+<edge source="C_M_pcholste_hs_c" target="R_PCHOLSTE_HSPLA2"/>
+<edge source="C_M_pchol2linl_hs_c" target="R_PCHOL2LINL_HSPLA2"/>
+<edge source="C_M_pe2linl_hs_c" target="R_PE2LINL_HSPLA2"/>
+<edge source="C_M_pchol2ole_hs_c" target="R_PCHOL2OLE_HSPLA2"/>
+<edge source="C_M_pchol2palm_hs_c" target="R_PCHOL2PALM_HSPLA2"/>
+<edge source="C_M_pcholn15_hs_c" target="R_PCHOLN15_HSPLA2"/>
+<edge source="C_M_pcholar_hs_c" target="R_PCHOLAR_HSPLA2"/>
+<edge source="C_M_pcholn183_hs_c" target="R_PCHOLN183_HSPLA2"/>
+<edge source="C_M_pcholn1836_hs_c" target="R_PCHOLN1836_HSPLA2"/>
+<edge source="C_M_pcholn19_hs_c" target="R_PCHOLN19_HSPLA2"/>
+<edge source="C_M_pcholn201_hs_c" target="R_PCHOLN201_HSPLA2"/>
+<edge source="C_M_pcholn204_hs_c" target="R_PCHOLN204_HSPLA2"/>
+<edge source="C_M_pcholn205_hs_c" target="R_PCHOLN205_HSPLA2"/>
+<edge source="C_M_pcholn224_hs_c" target="R_PCHOLN224_HSPLA2"/>
+<edge source="C_M_pcholn225_hs_c" target="R_PCHOLN225_HSPLA2"/>
+<edge source="C_M_pcholn2254_hs_c" target="R_PCHOLN2254_HSPLA2"/>
+<edge source="C_M_pcholn226_hs_c" target="R_PCHOLN226_HSPLA2"/>
+<edge source="C_M_pear_hs_c" target="R_PEAR_HSPLA2"/>
+<edge source="C_M_pe203_hs_c" target="R_PE203_HSPLA2"/>
+<edge source="C_M_pe224_hs_c" target="R_PE224_HSPLA2"/>
+<edge source="C_M_pedh203_hs_c" target="R_PEDH203_HSPLA2"/>
+<edge source="C_M_pe12_hs_c" target="R_PEDH12_HSPLA2"/>
+<edge source="C_M_pe14_hs_c" target="R_PEDH14_HSPLA2"/>
+<edge source="C_M_pe161_hs_c" target="R_PEDH161_HSPLA2"/>
+<edge source="C_M_pe13_hs_c" target="R_PEDH13_HSPLA2"/>
+<edge source="C_M_pe15_hs_c" target="R_PEDH15_HSPLA2"/>
+<edge source="C_M_pe17_hs_c" target="R_PEDH17_HSPLA2"/>
+<edge source="C_M_pcholn203_hs_c" target="R_PCHOLN203_HSPLA2"/>
+<edge source="C_M_pailar_hs_c" target="R_PAILAR_HSPLA2"/>
+<edge source="C_M_pcholn24_hs_c" target="R_PCHOLN24_HSPLA2"/>
+<edge source="C_M_pcholn261_hs_c" target="R_PCHOLN261_HSPLA2"/>
+<edge source="C_M_pcholn281_hs_c" target="R_PCHOLN281_HSPLA2"/>
+<edge source="C_M_pcholn28_hs_c" target="R_PCHOLN28_HSPLA2"/>
+<edge source="C_M_pcholdoc_hs_c" target="R_PCHOLDOC_HSPLA2"/>
+<edge source="C_M_pcholeic_hs_c" target="R_PCHOLDEIC_HSPLA2"/>
+<edge source="C_M_pcholet_hs_c" target="R_PCHOLDET_HSPLA2"/>
+<edge source="C_M_pcholhep_hs_c" target="R_PCHOLHEP_HSPLA2"/>
+<edge source="C_M_pchollinl_hs_c" target="R_PCHOLLINL_HSPLA2"/>
+<edge source="C_M_pelinl_hs_c" target="R_PELINL_HSPLA2"/>
+<edge source="C_M_glyc2p_c" target="R_GPDDACHOL"/>
+<edge source="C_M_pear_hs_e" target="R_ARACHETH"/>
+<edge source="C_M_aracheth_e" target="R_ARACHETH"/>
+<edge source="C_M_pa_hs_e" target="R_ARACHETH"/>
+<edge source="C_M_pa_hs_e" target="R_DIDECAETH"/>
+<edge source="C_M_pa_hs_e" target="R_DIHOLINETH"/>
+<edge source="C_M_pa_hs_e" target="R_DOCTETETH"/>
+<edge source="C_M_pa_hs_e" target="R_HEPDECETH"/>
+<edge source="C_M_pa_hs_e" target="R_HEXDECEETH"/>
+<edge source="C_M_pa_hs_e" target="R_OLEETH"/>
+<edge source="C_M_pa_hs_e" target="R_PELINETH"/>
+<edge source="C_M_pa_hs_e" target="R_PENDECAETH"/>
+<edge source="C_M_pa_hs_e" target="R_PEPALM"/>
+<edge source="C_M_pa_hs_e" target="R_STEETH"/>
+<edge source="C_M_pa_hs_e" target="R_TETDECAETH"/>
+<edge source="C_M_pa_hs_e" target="R_TRIDECETH"/>
+<edge source="C_M_pe12_hs_e" target="R_DIDECAETH"/>
+<edge source="C_M_pe12_hs_e" target="R_TETDECAETH"/>
+<edge source="C_M_didecaeth_e" target="R_DIDECAETH"/>
+<edge source="C_M_pedh203_hs_e" target="R_DIHOLINETH"/>
+<edge source="C_M_diholineth_e" target="R_DIHOLINETH"/>
+<edge source="C_M_pe224_hs_e" target="R_DOCTETETH"/>
+<edge source="C_M_docteteth_e" target="R_DOCTETETH"/>
+<edge source="C_M_pe15_hs_e" target="R_HEPDECETH"/>
+<edge source="C_M_pe15_hs_e" target="R_PENDECAETH"/>
+<edge source="C_M_hepdeceth_e" target="R_HEPDECETH"/>
+<edge source="C_M_pe161_hs_e" target="R_HEXDECEETH"/>
+<edge source="C_M_hexdeceeth_e" target="R_HEXDECEETH"/>
+<edge source="C_M_peole_hs_e" target="R_OLEETH"/>
+<edge source="C_M_oleth_e" target="R_OLEETH"/>
+<edge source="C_M_pelinl_hs_e" target="R_PELINETH"/>
+<edge source="C_M_lineth_e" target="R_PELINETH"/>
+<edge source="C_M_pendecaeth_e" target="R_PENDECAETH"/>
+<edge source="C_M_pepalm_hs_e" target="R_PEPALM"/>
+<edge source="C_M_pmeth_e" target="R_PEPALM"/>
+<edge source="C_M_peste_hs_e" target="R_STEETH"/>
+<edge source="C_M_steeth_e" target="R_STEETH"/>
+<edge source="C_M_tetdecaeth_e" target="R_TETDECAETH"/>
+<edge source="C_M_pe13_hs_e" target="R_TRIDECETH"/>
+<edge source="C_M_trideceth_e" target="R_TRIDECETH"/>
+<edge source="C_M_dhap_m" target="R_G3PD1irm"/>
+<edge source="C_M_nadh_m" target="R_G3PD1irm"/>
+<edge source="C_M_nad_m" target="R_G3PD1irm"/>
+<edge source="C_M_co2_c" target="R_PSDm_hsc"/>
+<edge source="C_M_h2o_m" target="R_PGPP_hsc"/>
+<edge source="C_M_pgp_hs_m" target="R_PGPP_hsc"/>
+<edge source="C_M_pgp_hs_m" target="R_HMR_0582"/>
+<edge source="C_M_pglyc_hs_m" target="R_PGPP_hsc"/>
+<edge source="C_M_pglyc_hs_m" target="R_HMR_0586"/>
+<edge source="C_M_pi_m" target="R_PGPP_hsc"/>
+<edge source="C_M_alpa_hs_c" target="R_AGPAT4"/>
+<edge source="C_M_lnlccoa_c" target="R_AGPAT4"/>
+<edge source="C_M_dhap_c" target="R_G3PD1ir"/>
+<edge source="C_M_dhap_c" target="R_G3PD2"/>
+<edge source="C_M_dhap_c" target="R_G3PD"/>
+<edge source="C_M_nadh_c" target="R_G3PD1ir"/>
+<edge source="C_M_nad_c" target="R_G3PD1ir"/>
+<edge source="C_M_chsterol_c" target="R_HMR_0634"/>
+<edge source="C_M_fad_c" target="R_G3PD"/>
+<edge source="C_M_fadh2_c" target="R_G3PD"/>
+<edge source="C_M_cmp_m" target="R_HMR_0582"/>
+<edge source="C_M_cmp_m" target="R_HMR_0586"/>
+<edge source="C_M_clpn_hs_m" target="R_HMR_0586"/>
+<edge source="C_M_HC02042_c" target="R_HMR_0678"/>
+<edge source="C_M_HC02054_c" target="R_HMR_0601"/>
+<edge source="C_M_HC02050_c" target="R_HMR_0597"/>
+<edge source="C_M_HC02050_c" target="R_HMR_0629"/>
+<edge source="C_M_HC02056_c" target="R_HMR_0597"/>
+<edge source="C_M_HC02056_c" target="R_HMR_0625"/>
+<edge source="C_M_HC02051_c" target="R_HMR_0598"/>
+<edge source="C_M_HC02051_c" target="R_HMR_0642"/>
+<edge source="C_M_HC02057_c" target="R_HMR_0598"/>
+<edge source="C_M_HC02057_c" target="R_HMR_0614"/>
+<edge source="C_M_HC02060_c" target="R_HMR_0601"/>
+<edge source="C_M_HC02060_c" target="R_HMR_0672"/>
+<edge source="C_M_xolest2_hs_c" target="R_HMR_0634"/>
+<edge source="C_M_M02686_c" target="R_HMR_0653"/>
+<edge source="C_M_M02686_c" target="R_HMR_0654"/>
+<edge source="C_M_M02758_c" target="R_HMR_0654"/>
+<edge source="C_M_M02758_c" target="R_HMR_0657"/>
+<edge source="C_M_HC02070_c" target="R_HMR_0672"/>
+<edge source="C_M_HC02076_c" target="R_HMR_0672"/>
+<edge source="C_M_HC02076_c" target="R_HMR_0678"/>
+<edge source="C_M_atp_e" target="R_HMR_7755"/>
+<edge source="C_M_dha_e" target="R_HMR_7755"/>
+<edge source="C_M_adp_e" target="R_HMR_7755"/>
+<edge source="C_M_dhap_e" target="R_HMR_7755"/>
+</graph></graphml>

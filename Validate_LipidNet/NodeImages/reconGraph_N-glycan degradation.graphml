@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="node" attr.name="style" attr.type="string"/>
+<key id="d2" for="node" attr.name="image" attr.type="string"/>
+<key id="d1" for="node" attr.name="type" attr.type="string"/>
+<key id="d0" for="node" attr.name="SMILES" attr.type="string"/>
+<graph edgedefault="undirected"><node id="origin"/>
+<node id="C_M_h2o_l">
+  <data key="d0">[OH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h2o_l.png</data>
+</node>
+<node id="C_M_m2mn_l">
+  <data key="d0">[CH3][C]([OH])=[N][C@@H]1[C@@H]([OH])[C@H]([O][C@H]2[O][C@@H]([CH2][OH])[C@H]([OH])[C@@H]([O][C@H]3[O][C@@H]([CH2][OH])[C@H]([OH])[C@@H]([O][C@@H]4[O][C@@H]([CH2][OH])[C@H]([OH])[C@@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@@H]([CH2][OH])[O][C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_m2mn_l.png</data>
+</node>
+<node id="C_M_man_l">
+  <data key="d0">[OH][CH2][C@H]1[O][CH]([OH])[C@@H]([OH])[C@@H]([OH])[C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_man_l.png</data>
+</node>
+<node id="C_M_mn_l">
+  <data key="d0">[CH3][C]([OH])=[N][C@@H]1[C@@H]([OH])[C@H]([O][C@H]2[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@@H]2[OH])[C@@H]([CH2][OH])[O][C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_mn_l.png</data>
+</node>
+<node id="C_M_acgam_l">
+  <data key="d0">[CH3][C]([OH])=[N][C@H]1[CH]([OH])[O][C@H]([CH2][OH])[C@@H]([OH])[C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_acgam_l.png</data>
+</node>
+<node id="C_M_h2o_e">
+  <data key="d0">[OH2]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_h2o_e.png</data>
+</node>
+<node id="C_M_fuc__L_e">
+  <data key="d0">[CH3][C@@H]1[O][CH]([OH])[C@@H]([OH])[C@H]([OH])[C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_fuc__L_e.png</data>
+</node>
+<node id="C_M_fuc__L_l">
+  <data key="d0">[CH3][C@@H]1[O][CH]([OH])[C@@H]([OH])[C@H]([OH])[C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_fuc__L_l.png</data>
+</node>
+<node id="C_M_gal_l">
+  <data key="d0">[OH][CH2][C@H]1[O][C@H]([OH])[C@H]([OH])[C@@H]([OH])[C@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_gal_l.png</data>
+</node>
+<node id="C_M_Asn_X_Ser_Thr_l">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][C]([NH2])=[O])[NH][C]([*])=[O]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_Asn_X_Ser_Thr_l.png</data>
+</node>
+<node id="C_M_acnam_l">
+  <data key="d0">[CH3][C]([O-])=[N][C@H]1[C@H]([C@H]([OH])[C@H]([OH])[CH2][OH])[O][C@]([OH])([C](=[O])[OH])[CH2][C@@H]1[OH]</data>
+  <data key="d1">fictive</data>
+  <data key="d2">file:///C:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C_M_acnam_l.png</data>
+</node>
+<node id="R_A_MANASEly">
+  <data key="d3">reaction</data>
+</node>
+<node id="R_B_MANNASEly">
+  <data key="d3">reaction</data>
+</node>
+<edge source="C_M_h2o_l" target="R_A_MANASEly"/>
+<edge source="C_M_h2o_l" target="R_B_MANNASEly"/>
+<edge source="C_M_m2mn_l" target="R_A_MANASEly"/>
+<edge source="C_M_man_l" target="R_A_MANASEly"/>
+<edge source="C_M_man_l" target="R_B_MANNASEly"/>
+<edge source="C_M_mn_l" target="R_A_MANASEly"/>
+<edge source="C_M_mn_l" target="R_B_MANNASEly"/>
+<edge source="C_M_acgam_l" target="R_B_MANNASEly"/>
+</graph></graphml>

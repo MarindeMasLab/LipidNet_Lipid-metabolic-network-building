@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="node" attr.name="image" attr.type="string"/>
+<key id="d1" for="node" attr.name="type" attr.type="string"/>
+<key id="d0" for="node" attr.name="SMILES" attr.type="string"/>
+<graph edgedefault="undirected"><node id="origin"/>
+<node id="C04903_Cytosol">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_Cytosol.png</data>
+</node>
+<node id="C15656_Cytosol">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_Cytosol.png</data>
+</node>
+<node id="C04903_Endoplasmic reticulum">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_Endoplasmic reticulum.png</data>
+</node>
+<node id="C15656_Endoplasmic reticulum">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_Endoplasmic reticulum.png</data>
+</node>
+<node id="C04903_Extracellular">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_Extracellular.png</data>
+</node>
+<node id="C15656_Extracellular">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_Extracellular.png</data>
+</node>
+<node id="C04903_Golgi apparatus">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_Golgi apparatus.png</data>
+</node>
+<node id="C15656_Golgi apparatus">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_Golgi apparatus.png</data>
+</node>
+<node id="C04903_Nucleus">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_Nucleus.png</data>
+</node>
+<node id="C15656_Nucleus">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_Nucleus.png</data>
+</node>
+<node id="C04903_Plasma membrane">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_Plasma membrane.png</data>
+</node>
+<node id="C15656_Plasma membrane">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_Plasma membrane.png</data>
+</node>
+<node id="C04903_synapse">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([OH])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C04903_synapse.png</data>
+</node>
+<node id="C15656_synapse">
+  <data key="d0">[*][NH][C](=[O])[C@H]([CH2][O][C@@H]1[O][CH2][C@@H]([O][C@@H]2[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]3[O][C@H]([CH2][OH])[C@H]([OH])[C@H]([O][C@@H]4[O][C@H]([C](=[O])[OH])[C@@H]([O][C@H]5[O][C@H]([CH2][OH])[C@@H]([OH])[C@H]([OH])[C@H]5[NH][C]([CH3])=[O])[C@H]([OH])[C@H]4[OH])[C@H]3[OH])[C@H]2[OH])[C@H]([OH])[C@H]1[OH])[NH][C]([*])=[O]</data>
+  <data key="d1">in_original_network</data>
+  <data key="d2">file:///c:/Users/david/Documents/NewLipidNet/New_LipidNet/NodeImages/C15656_synapse.png</data>
+</node>
+<edge source="origin" target="C04903_Cytosol"/>
+<edge source="origin" target="C15656_Cytosol"/>
+<edge source="origin" target="C04903_Endoplasmic reticulum"/>
+<edge source="origin" target="C15656_Endoplasmic reticulum"/>
+<edge source="origin" target="C04903_Extracellular"/>
+<edge source="origin" target="C15656_Extracellular"/>
+<edge source="origin" target="C04903_Golgi apparatus"/>
+<edge source="origin" target="C15656_Golgi apparatus"/>
+<edge source="origin" target="C04903_Nucleus"/>
+<edge source="origin" target="C15656_Nucleus"/>
+<edge source="origin" target="C04903_Plasma membrane"/>
+<edge source="origin" target="C15656_Plasma membrane"/>
+<edge source="origin" target="C04903_synapse"/>
+<edge source="origin" target="C15656_synapse"/>
+</graph></graphml>
